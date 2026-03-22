@@ -1,20 +1,16 @@
 .{
     .name = .multiaddr,
-
     .fingerprint = 0x94ccdcfa76b2360a,
-
     .version = "0.1.0",
-
-    .minimum_zig_version = "0.15.2",
-
+    .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .zmultiformats = .{
-            .url = "git+https://github.com/zen-eth/multiformats-zig#59a2dd24949fffa226907b29340b00b0e805bfc9",
-            .hash = "zmultiformats-0.1.0-yjvchuJoBABua_AUUfrQNBEohw4Lq0GMhsqW5FmzQmKr",
+            .url = "git+https://github.com/lodekeeper-z/multiformats-zig?ref=chore/zig-0.16#35c35610cf2206c749d2c6b9e622df86b552b30e",
+            .hash = "zmultiformats-0.1.0-yjvchrd2BADwrCLFK73hP4--MnCbv1ZlCCsHE2FU7VQo",
         },
         .peer_id = .{
-            .url = "https://github.com/blockblaz/peer-id/archive/refs/heads/v0.15.2.tar.gz",
-            .hash = "peer_id-0.0.0-vHIk8ZdfAADctTzIgznksWwEzygVynEeSKDim42Pz-QL",
+            .url = "git+https://github.com/lodekeeper-z/peer-id-zig?ref=chore/zig-0.16#dbd6e5f7f298d7d84924a140bb907279e1d65792",
+            .hash = "peer_id-0.0.0-vHIk8eJYAADe5NbcZ5NqI2F-3SGQttAOxAaKPBcWHwk6",
         },
     },
     .paths = .{
